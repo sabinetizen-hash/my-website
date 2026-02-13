@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anurag Kumar - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">AK</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section - The main introduction area -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Anurag Kumar</span></h1>
+                <p class="hero-subtitle">ECE VLSI Engineering Student | NITP</p>
+                <p class="hero-description">
+                    Passionate about technology and problem-solving. Building modern solutions with code.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="https://github.com/sabinetizen-hash/Anurag-kumar" target="_blank" class="btn btn-secondary">View My GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section - Personal introduction and background -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a passionate ECE VLSI student at NITP (National Institute of Technology Patna) 
+                        with Roll Number 2512042. I love exploring new technologies and building projects 
+                        that solve real-world problems.
+                    </p>
+                    <p>
+                        Beyond academics, I'm constantly learning and improving my skills in programming, 
+                        web development, and emerging technologies. I believe in the power of code to 
+                        create meaningful impact.
+                    </p>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">College:</span>
+                            <span class="info-value">NITP</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Roll Number:</span>
+                            <span class="info-value">2512042</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Branch:</span>
+                            <span class="info-value">ECE VLSI</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">sabinetizen@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section - Grid of skills with cards -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <!-- Each skill is displayed as a card with icon and name -->
+                <div class="skill-card">
+                    <div class="skill-icon">C</div>
+                    <h3 class="skill-name">C</h3>
+                    <p class="skill-desc">System programming & algorithms</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">C++</div>
+                    <h3 class="skill-name">C++</h3>
+                    <p class="skill-desc">OOP & advanced programming</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🐍</div>
+                    <h3 class="skill-name">Python</h3>
+                    <p class="skill-desc">Data structures & scripting</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - Call-to-action for reaching out -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="contact-subtitle">
+                I'd love to hear from you! Feel free to reach out for collaborations or just a friendly hello.
+            </p>
+            
+            <div class="contact-content">
+                <!-- Contact form -->
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+
+                <!-- Social links and contact info -->
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>Email</h3>
+                        <a href="mailto:sabinetizen@gmail.com">sabinetizen@gmail.com</a>
+                    </div>
+                    <div class="contact-card">
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/sabinetizen-hash/Anurag-kumar" target="_blank">
+                            github.com/sabinetizen-hash
+                        </a>
+                    </div>
+                    <div class="contact-card">
+                        <h3>LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/anurag" target="_blank">LinkedIn Profile</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section - Copyright and closing info -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Anurag Kumar. All rights reserved.</p>
+            <p>Designed with <span class="heart">❤️</span> and CSS</p>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript file for interactivity -->
+    <script src="script.js"></script>
+</body>
+</html>
